@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **AgP Playground has been deprecated and is no longer maintained.**
+>
+> Please use the **[Models API](https://hub.hcompany.ai/about-the-models-api)** and **[Agent API](https://hub.hcompany.ai/computer-use-agents/introduction)** instead. The Agent Platform SDK now ships as **`hai-agents`** — [npm](https://www.npmjs.com/package/hai-agents) · [PyPI](https://pypi.org/project/hai-agents/) · [SDK docs](https://hub.hcompany.ai/computer-use-agents/integrations).
+
 # AgP Playground
 
 An interactive playground for working with hcompany agents. This application provides a user-friendly interface to run web automation agents, view real-time events, and experiment with different SDK methods.
